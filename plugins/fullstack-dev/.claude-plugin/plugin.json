@@ -1,0 +1,19 @@
+{
+  "name": "fullstack-dev",
+  "description": "Senior Fullstack Engineer persona + workflow for Claude Code. Worktree → design → plan → implement → verify → review → ship a PR → babysit through merge. Persistent project brain keeps each task starting smarter than the last.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Khiem Le",
+    "email": "khiemlq@gmail.com"
+  },
+  "homepage": "https://github.com/khiemle/one-man-team/tree/main/plugins/fullstack-dev",
+  "repository": "https://github.com/khiemle/one-man-team",
+  "license": "MIT",
+  "keywords": [
+    "fullstack",
+    "senior-engineer",
+    "tdd",
+    "code-review",
+    "one-man-team"
+  ]
+}

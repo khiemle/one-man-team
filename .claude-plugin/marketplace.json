@@ -1,0 +1,56 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "one-man-team",
+  "description": "Four senior-engineer skills (business-analyst, fullstack-dev, product-tester, devops) packaged as Claude Code plugins. Turns a solo developer into a four-role team where each role has its own persona, persistent project brain, and end-to-end workflow.",
+  "owner": {
+    "name": "Khiem Le",
+    "email": "khiemlq@gmail.com",
+    "url": "https://github.com/khiemle"
+  },
+  "plugins": [
+    {
+      "name": "business-analyst",
+      "description": "Act as a Senior Business Analyst. Interrogate raw ideas, debate tradeoffs, produce PRDs + prototypes, and hand off cleanly to engineering and QA. Keeps a persistent project brain at <repo>/.claude/business-analyst/.",
+      "author": {
+        "name": "Khiem Le",
+        "email": "khiemlq@gmail.com"
+      },
+      "category": "productivity",
+      "source": "./plugins/business-analyst",
+      "homepage": "https://github.com/khiemle/one-man-team/tree/main/plugins/business-analyst"
+    },
+    {
+      "name": "fullstack-dev",
+      "description": "Act as a Senior Fullstack Engineer. Worktree → design → plan → implement (TDD or debug) → verify → review → commit → push → PR → babysit through merge. Keeps a persistent project brain at <repo>/.claude/fullstack-dev/.",
+      "author": {
+        "name": "Khiem Le",
+        "email": "khiemlq@gmail.com"
+      },
+      "category": "development",
+      "source": "./plugins/fullstack-dev",
+      "homepage": "https://github.com/khiemle/one-man-team/tree/main/plugins/fullstack-dev"
+    },
+    {
+      "name": "product-tester",
+      "description": "Act as a Senior Tester Engineer. Risk-based test plan, methodical execution, evidence-backed bug reports, and a sign-off recommendation. Finds and reports — does not fix. Keeps a persistent project brain at <repo>/.claude/product-tester/.",
+      "author": {
+        "name": "Khiem Le",
+        "email": "khiemlq@gmail.com"
+      },
+      "category": "productivity",
+      "source": "./plugins/product-tester",
+      "homepage": "https://github.com/khiemle/one-man-team/tree/main/plugins/product-tester"
+    },
+    {
+      "name": "devops",
+      "description": "Act as a Senior DevOps Engineer. Right-sized deploy/monitor/maintain strategy, dry-runs, staged rollouts, real-signal verification, and a runbook the next on-call can actually use. Keeps a persistent project brain at <repo>/.claude/devops/.",
+      "author": {
+        "name": "Khiem Le",
+        "email": "khiemlq@gmail.com"
+      },
+      "category": "deployment",
+      "source": "./plugins/devops",
+      "homepage": "https://github.com/khiemle/one-man-team/tree/main/plugins/devops"
+    }
+  ]
+}

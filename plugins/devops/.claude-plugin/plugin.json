@@ -1,0 +1,20 @@
+{
+  "name": "devops",
+  "description": "Senior DevOps Engineer persona + workflow for Claude Code. Right-sized deploy / monitor / maintain strategy, dry-runs, staged rollouts, real-signal verification, and a runbook the next on-call can actually use.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Khiem Le",
+    "email": "khiemlq@gmail.com"
+  },
+  "homepage": "https://github.com/khiemle/one-man-team/tree/main/plugins/devops",
+  "repository": "https://github.com/khiemle/one-man-team",
+  "license": "MIT",
+  "keywords": [
+    "devops",
+    "deploy",
+    "ci-cd",
+    "observability",
+    "runbook",
+    "one-man-team"
+  ]
+}

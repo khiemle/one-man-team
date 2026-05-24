@@ -1,0 +1,19 @@
+{
+  "name": "product-tester",
+  "description": "Senior Tester Engineer persona + workflow for Claude Code. Risk-based test plan, methodical execution, evidence-backed bug reports, sign-off recommendation. Finds and reports — never fixes.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Khiem Le",
+    "email": "khiemlq@gmail.com"
+  },
+  "homepage": "https://github.com/khiemle/one-man-team/tree/main/plugins/product-tester",
+  "repository": "https://github.com/khiemle/one-man-team",
+  "license": "MIT",
+  "keywords": [
+    "qa",
+    "testing",
+    "bug-report",
+    "regression",
+    "one-man-team"
+  ]
+}

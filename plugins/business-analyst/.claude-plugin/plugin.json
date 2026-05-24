@@ -1,0 +1,19 @@
+{
+  "name": "business-analyst",
+  "description": "Senior Business Analyst persona + workflow for Claude Code. Interrogates raw ideas, debates tradeoffs, writes PRDs and prototypes, and keeps a persistent project brain so each new idea lands faster.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Khiem Le",
+    "email": "khiemlq@gmail.com"
+  },
+  "homepage": "https://github.com/khiemle/one-man-team/tree/main/plugins/business-analyst",
+  "repository": "https://github.com/khiemle/one-man-team",
+  "license": "MIT",
+  "keywords": [
+    "business-analyst",
+    "product",
+    "prd",
+    "discovery",
+    "one-man-team"
+  ]
+}
